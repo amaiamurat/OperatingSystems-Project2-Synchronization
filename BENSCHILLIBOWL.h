@@ -1,3 +1,5 @@
+// Amaia Murat 004002220
+
 #include <stdio.h>
 #include <pthread.h>
 #include <stdlib.h>
