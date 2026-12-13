@@ -79,23 +79,6 @@ This ensures mutual exclusion and prevents concurrent modifications from produci
 - Signal handling
 - Dynamic memory and resource management
 
-## Testing & Results
-
-The implementation was tested using the provided reference executable, `ref_psdd`, and the course autograder.
-
-<text weight="semibold" color="success">Autograder Result: 95/100</text>
-
-| Evaluation Category | Score |
-|---|---:|
-| Correctness | 48/50 |
-| Code Structure and Style | 24/25 |
-| Synchronization and Concurrency | 23/25 |
-| Extra Credit | 0/25 |
-
-The implementation successfully created parent and child processes, synchronized access to shared memory, prevented apparent race conditions, and handled process termination and resource cleanup.
-
-The extra credit extension for supporting Lovable Mom and multiple students was not implemented.
-
 ---
 
 # Part 2: Thread Synchronization – Benschillibowl Restaurant
@@ -193,44 +176,8 @@ The restaurant follows a structured lifecycle:
 - Thread lifecycle management
 - Race condition prevention
 
-## Testing & Results
-
-The implementation was tested using the provided reference executable, `BENSCHILLIBOWL_ref`, and the course autograder.
-
-<text weight="semibold" color="success">Autograder Result: 100/100</text>
-
-| Evaluation Category | Result |
-|---|---|
-| Compilation | Passed |
-| Correctness and Synchronization | 50/50 |
-| Resource Management and Memory | 30/30 |
-| Code Quality and Style | 20/20 |
-| Total | 100/100 |
-
-The implementation successfully synchronized customer and cook threads, managed the bounded order queue, handled dynamic memory allocation and deallocation, and ensured that all threads completed before restaurant resources were released.
-
 ---
 
-# Key Learning Outcomes
-
-Together, these projects provided practical experience applying operating systems concepts to problems involving concurrent execution and shared resources.
-
-Key concepts explored included:
-
-- Understanding the differences between processes and threads.
-- Implementing inter-process communication using shared memory.
-- Using System V semaphores to enforce mutual exclusion between processes.
-- Creating and managing processes using `fork()`.
-- Implementing multithreaded applications using POSIX threads.
-- Synchronizing shared resources using mutex locks and condition variables.
-- Applying producer-consumer and bounded-buffer synchronization patterns.
-- Preventing race conditions through coordinated resource access.
-- Managing dynamically allocated memory and synchronization resources.
-- Coordinating process and thread termination.
-
----
-
-**Repository:** Operating Systems – Process & Thread Synchronization  
 **Projects:** IPC Using Semaphores; Benschillibowl Restaurant  
 **Language:** C  
 **Development Environment:** Codio  
